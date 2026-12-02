@@ -1,63 +1,69 @@
-@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
 @import "tailwindcss";
-
-@theme {
-  --color-primary: #d7263d;
-  --color-bg: #ECCACA;
-  --color-bg-light: #fff;
-  --color-text-primary: #171717;
-  --color-text-secondary: #FFF;
-  --color-body:#fcebec;
-  --color-yes: blue;
-  --color-no: red;
-  --font-default: "Lexend", sans-serif;
-  --animate-user: User 1s ease-in-out forwards;
-  --animate-box-in: BoxIn 1s ease-in-out forwards;
-  --animate-box-out: BoxOut 1s ease-in-out forwards;
-}
-.ButtonOn {
-  color: var(--color-text-secondary);
-  background-color: var(--color-primary);
-  border-color: transparent;
-}
-.ButtonOff {
-  color: var(--color-text-primary);
-  background-color: transparent;
-  border-color: var(--color-primary);
-}
-.ButtonOff:hover {
-  color: var(--color-text-secondary);
-  background-color: var(--color-primary);
-  border-color: transparent;
-}
-* {
-  scroll-behavior: smooth;
-  box-sizing: border-box;
-  font-family: var(--font-default);
-}
-@keyframes User {
-  0% {
-    opacity: 0%;
-    transform: translateX(-10%);
+@layer base {
+  @theme {
+    --color-primary: #d7263d;
+    --color-tittle-secondary: #FFD000;
+    --color-secondary: #FF5C00;
+    --color-bg: #eccaca;
+    --color-bg-light: #fff;
+    --color-bg-dark: #0d172c;
+    --color-text-primary: #171717;
+    --color-text-secondary: #fff;
+    --color-body: #fcebec;
+    --color-yes: #197c49;
+    --color-no: red;
+    --font-default: "Sora", sans-serif;
+    --font-name: "Space Grotesk", sans-serif;
+    --animate-user: User 1s ease-in-out forwards;
+    --animate-box-in: BoxIn 1s ease-in-out forwards;
+    --animate-box-out: BoxOut 1s ease-in-out forwards;
   }
-  100% {
-    opacity: 100%;
-    transform: translateX(0%);
+  .ButtonOn {
+    color: var(--color-text-secondary);
+    background-color: var(--color-primary);
+    border-color: transparent;
   }
-}
-@keyframes BoxIn {
-  0% {
-    opacity: 0%;
+  .ButtonOff {
+    color: var(--color-text-primary);
+    background-color: transparent;
+    border-color: var(--color-primary);
   }
-  100% {
-    opacity: 100%;
+  .ButtonOff:hover {
+    color: var(--color-text-secondary);
+    background-color: var(--color-primary);
+    border-color: transparent;
   }
-}
-@keyframes BoxOut {
-  0% {
-    opacity: 100%;
+  * {
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    font-family: var(--font-default);
   }
-  100% {
-    opacity: 0%;
+  @keyframes User {
+    0% {
+      opacity: 0%;
+      transform: translateX(-10%);
+    }
+    100% {
+      opacity: 100%;
+      transform: translateX(0%);
+    }
+  }
+  @keyframes BoxIn {
+    0% {
+      opacity: 0%;
+    }
+    100% {
+      opacity: 100%;
+    }
+  }
+  @keyframes BoxOut {
+    0% {
+      opacity: 100%;
+    }
+    100% {
+      opacity: 0%;
+    }
   }
 }

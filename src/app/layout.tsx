@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Portfolio",
+  title: "Alan Martins - Desenvolvedor Full-Stack",
   description: "Portfolio de ALAN-MS-SU",
 };
 
@@ -13,7 +13,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-br">
-      <body className="bg-body">{children}</body>
+      <body className="bg-body overflow-x-hidden">{children}</body>
     </html>
   );
 }
