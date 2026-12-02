@@ -5,7 +5,7 @@ export async function UserSection() {
   return (
     <section
       id="Initiation"
-      className="flex flex-col justify-center items-center gap-y-15 xl:gap-x-[300px] lg:gap-x-[200px] md:gap-x-[100px] gap-x-[50px] mt-[30px] h-screen relative w-full"
+      className="flex flex-col justify-center items-center gap-y-15 xl:gap-x-[300px] lg:gap-x-[200px] md:gap-x-[100px] gap-x-[50px] mt-[30px] min-h-screen relative w-full"
     >
       <div className="bg-bg-dark rounded-full p-2 pr-4 pl-8 animate-user [animation-delay:800ms] opacity-0">
         <div className="bg-yes h-[10px] w-[10px] rounded-full absolute top-[calc(50%-5px)] left-3.5"></div>
@@ -34,11 +34,11 @@ export async function UserSection() {
       <p className="xl:text-xl lg:text-lg text-sm w-210 text-center animate-user opacity-0 [animation-delay:1100ms]">
         {Describe}
       </p>
-      <div className="flex flex-row justify-center items-center gap-x-10">
+      <div className="flex flex-row justify-center items-center gap-x-10 opacity-0 animate-user [animation-delay:1100ms]">
         <LinkStyle Href="/#Projects" Text="Ver Projetos" />
         <LinkStyle Href="/#Contact" Text="Entrar em Contato" />
       </div>
-      <div className="flex flex-row justify-center items-center gap-x-10">
+      <div className="flex flex-row justify-center items-center gap-x-10 opacity-0 animate-user [animation-delay:1100ms]">
         {Statistics.map(({ Name, Statistic, Icon }, index) => {
           return (
             <div
