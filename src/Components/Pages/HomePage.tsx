@@ -6,7 +6,7 @@ import {
   UserSection,
   ViewProjects,
 } from "@/Components/Pieces";
-import { JobsSection } from "../Pieces/User/JobsSection";
+import { About } from "../Pieces/User/About";
 export async function HomePage({Query}:{Query:string[]}) {
 
   return (
@@ -14,7 +14,7 @@ export async function HomePage({Query}:{Query:string[]}) {
       <Header />
       <UserSection />
       <HR />
-      <JobsSection />
+      <About />
       <HR/>
       <Stack />
       <HR />

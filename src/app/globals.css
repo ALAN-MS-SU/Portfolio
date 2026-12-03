@@ -6,12 +6,15 @@
     --color-primary: #d7263d;
     --color-tittle-secondary: #ffd000;
     --color-secondary: #ff5c00;
+    --color-third: #f4b218;
     --color-bg: #eccaca;
-    --color-bg-light: #fff;
+    --color-bg-light: #f4f2ed;
+    --color-bg-emphasis: #fbdbe1;
     --color-bg-dark: #0d172c;
+    --color-border-light: #f4adbb;
     --color-text-primary: #171717;
     --color-text-secondary: #fff;
-    --color-body: #fcebec;
+    --color-body: #fbeaed;
     --color-yes: #197c49;
     --color-no: red;
     --font-default: "Sora", sans-serif;
