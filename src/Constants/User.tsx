@@ -1,4 +1,4 @@
-import { User } from "../Model/@Types";
+import { About, User } from "../Model/@Types";
 import { FaLinkedin, FaGithubSquare } from "react-icons/fa";
 import { VscDeveloperTools } from "react-icons/vsc";
 import { BsRocketTakeoffFill } from "react-icons/bs";
@@ -22,8 +22,8 @@ export const GitUser: User = {
   ],
 };
 
-export const AboutUser = {
-  Tittle: "",
+export const AboutUser: About = {
+  Tittle: "Sobre Mim",
   HeadLine: "Desenvolvendo soluções ?completas?, da interface à arquitetura.",
   About: [
     "Sou ?Desenvolvedor Full Stack?, com quase 5 anos de estudos e desenvolvimento de projetos pessoais. Tenho maior afinidade com o ?Back-End?, onde exploro a arquitetura, a lógica e as diferentes possibilidades de construção de sistemas.",

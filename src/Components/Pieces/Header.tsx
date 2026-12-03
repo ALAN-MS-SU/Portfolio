@@ -1,8 +1,6 @@
-import { GitUser } from "@/Constants";
 import Link from "next/link";
 
 export function Header() {
-  const { Name, Acting } = GitUser;
   const Nav = [
     { Href: "/#Initiation", Text: "Início" },
     { Href: "/#About", Text: "Sobre" },

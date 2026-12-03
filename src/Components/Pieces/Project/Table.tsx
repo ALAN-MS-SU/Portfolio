@@ -1,5 +1,6 @@
 "use client";
 import { IconUrl } from "@/Constants";
+import Image from "next/image";
 export function Table({ Technologies }: { Technologies: string[] }) {
   let Cols = 0;
   const Table: string[][] = [];
@@ -37,7 +38,9 @@ export function Table({ Technologies }: { Technologies: string[] }) {
                 {Row.map((Col, index) => {
                   return (
                     <td key={index} align={"center"}>
-                      <img
+                      <Image
+                        width={0}
+                        height={0}
                         src={`${IconUrl}${Col}`}
                         alt={"Icon"}
                         className="@lg:w-15 @lg:h-15 @md:w-13 @md:h-13 @sm:w-10 @sm:h-10 w-8 h-8 transition-all ease-in hover:scale-125 cursor-pointer"

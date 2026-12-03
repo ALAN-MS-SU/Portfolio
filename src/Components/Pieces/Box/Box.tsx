@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { Project } from "../../../Model/@Types";
 import { useRouter } from "next/navigation";
 export function Box({ Project, ID }: { Project: Project; ID: number }) {
@@ -20,7 +21,9 @@ export function Box({ Project, ID }: { Project: Project; ID: number }) {
             "xl:w-[390px] xl:h-[390px] md:w-[400px] md:h-[400px] w-[290px] h-[290px] transition-all ease-in duration-[.5s]"
           }
         >
-          <img
+          <Image
+            height={500}
+            width={500}
             className="w-full h-full "
             src={`${URL}/${Project.Cover}`}
             alt="Photo"
@@ -33,7 +36,6 @@ export function Box({ Project, ID }: { Project: Project; ID: number }) {
                 ? `${Project.Name.substr(0, 18)}...`
                 : Project.Name}
             </h1>
-            
           </div>
         </div>
       </div>

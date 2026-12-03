@@ -2,7 +2,7 @@
 import { RefObject } from "react";
 import { Button } from "./Button";
 import { IconUrl } from "@/Constants";
-
+import Image from "next/image";
 export function NavButtons({
   Values,
   Text = false,
@@ -54,7 +54,9 @@ export function NavButtons({
             }}
           >
             {!Text && (
-              <img
+              <Image
+                height={0}
+                width={0}
                 src={`${IconUrl}${Item}`}
                 alt={Item}
                 className="h-full w-full transition-all ease-in hover:scale-125 cursor-pointer"

@@ -79,4 +79,13 @@
       opacity: 0%;
     }
   }
+  @layer utilities {
+    .reveal {
+      @apply opacity-0
+    }
+
+    .reveal.active {
+      @apply animate-user
+    }
+  }
 }

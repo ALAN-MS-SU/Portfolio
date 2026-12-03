@@ -1,4 +1,3 @@
-import React from "react";
 import { IconType } from "react-icons";
 
 export type User = {
@@ -14,3 +13,20 @@ export type User = {
     Icon: IconType;
   }[];
 };
+export type About = {
+   
+ Tittle: string;
+ HeadLine: string;
+ About: string[];
+ Emphasis: {
+ Tittle: string;
+ Describe: string;
+ };
+ Cards: {
+ Name: string;
+ Statistic: string;
+ Icon: IconType;
+ Color: "primary"|"secondary"|"third";
+ }[];
+
+}
