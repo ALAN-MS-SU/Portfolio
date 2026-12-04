@@ -1,9 +1,10 @@
 "use client";
 import { IconUrl } from "@/Constants";
+import { Stack } from "@/Model/@Types";
 import Image from "next/image";
-export function Table({ Technologies }: { Technologies: string[] }) {
+export function Table({ Technologies }: { Technologies: Stack[] }) {
   let Cols = 0;
-  const Table: string[][] = [];
+  const Table: Stack[][] = [];
   function GetCols(): number {
     let Max: number = 1;
     for (let i = 5; i >= 2; i--) {
@@ -41,7 +42,7 @@ export function Table({ Technologies }: { Technologies: string[] }) {
                       <Image
                         width={0}
                         height={0}
-                        src={`${IconUrl}${Col}`}
+                        src={`${IconUrl}${Col.Icon}`}
                         alt={"Icon"}
                         className="@lg:w-15 @lg:h-15 @md:w-13 @md:h-13 @sm:w-10 @sm:h-10 w-8 h-8 transition-all ease-in hover:scale-125 cursor-pointer"
                       />

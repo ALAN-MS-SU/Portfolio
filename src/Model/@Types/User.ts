@@ -14,19 +14,21 @@ export type User = {
   }[];
 };
 export type About = {
-   
- Tittle: string;
- HeadLine: string;
- About: string[];
- Emphasis: {
- Tittle: string;
- Describe: string;
- };
- Cards: {
- Name: string;
- Statistic: string;
- Icon: IconType;
- Color: "primary"|"secondary"|"third";
- }[];
-
-}
+  Tittle: string;
+  HeadLine: string;
+  About: string[];
+  Emphasis: {
+    Tittle: string;
+    Describe: string;
+  };
+  Cards: {
+    Name: string;
+    Statistic: string;
+    Icon: IconType;
+    Color: "primary" | "secondary" | "third";
+  }[];
+};
+export type Stack = {
+  Name: string;
+  Icon: string;
+};

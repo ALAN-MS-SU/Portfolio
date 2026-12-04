@@ -4,16 +4,16 @@ import Link from "next/link";
 import { MapEmphasis } from "@/Functions/Text/Text";
 import { FaArrowRightLong } from "react-icons/fa6";
 import { Reveal } from "../Animate/Reveal";
+import { Colors } from "@/Model/@Types";
 export function About() {
   const { Tittle, HeadLine, About, Emphasis, Cards } = AboutUser;
-  const Head = MapEmphasis({ Text: HeadLine, className: "text-third" });
+  const Head = MapEmphasis({
+    Text: HeadLine,
+    className:
+      "bg-clip-text text-transparent bg-gradient-to-br from-third to-secondary",
+  });
   const P1 = MapEmphasis({ Text: About[0], className: "font-bold" });
   const P2 = MapEmphasis({ Text: About[1], className: "font-bold" });
-  const Colors = {
-    primary: "text-primary",
-    secondary: "text-secondary",
-    third: "text-third",
-  };
   return (
     <>
       <section

@@ -1,7 +1,7 @@
 import { About, User } from "../Model/@Types";
 import { FaLinkedin, FaGithubSquare } from "react-icons/fa";
 import { VscDeveloperTools } from "react-icons/vsc";
-import { BsRocketTakeoffFill } from "react-icons/bs";
+import { HiOutlineRocketLaunch } from "react-icons/hi2";
 import { FaPeopleGroup } from "react-icons/fa6";
 import { LiaLaptopCodeSolid } from "react-icons/lia";
 import { LuBlocks } from "react-icons/lu";
@@ -17,7 +17,7 @@ export const GitUser: User = {
     "Sou um Desenvolvedor Full Stack, com foco em Back-End, mas também possuo experiência em Front-End. Estou sempre buscando melhorar minhas habilidades técnicas e interpessoais para evoluir os projetos dos quais participo e também me tornar uma pessoa melhor.",
   Statistics: [
     { Name: "Anos de Estudos", Statistic: 5, Icon: VscDeveloperTools },
-    { Name: "Projetos", Statistic: projects.length, Icon: BsRocketTakeoffFill },
+    { Name: "Projetos", Statistic: projects.length, Icon: HiOutlineRocketLaunch },
     { Name: "Empresas Atendidas", Statistic: 1, Icon: FaPeopleGroup },
   ],
 };
@@ -77,20 +77,4 @@ export const UserSocialMedia: { Icon: React.ReactNode; Link: string }[] = [
   },
 ];
 
-export const UserStack: string[] = [
-  "html",
-  "css",
-  "js",
-  "ts",
-  "nodejs",
-  "react",
-  "nextjs",
-  "tailwindcss",
-  "postgres",
-  "redis",
-  "git",
-  "docker",
-  "jest",
-  "linux",
-  "github",
-];
+
