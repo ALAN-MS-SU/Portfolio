@@ -1,8 +1,14 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { DetailedHTMLProps, HTMLAttributes, useEffect, useRef } from "react";
 
-export function Reveal({ children }: { children: React.ReactNode }) {
+export function Reveal({
+  children,
+  className,
+}: { children: React.ReactNode } & Pick<
+  DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>,
+  "className"
+>) {
   const ElementRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const Observer = new IntersectionObserver(
@@ -23,10 +29,7 @@ export function Reveal({ children }: { children: React.ReactNode }) {
   }, []);
 
   return (
-    <div
-      ref={ElementRef}
-      className={`reveal`}
-    >
+    <div ref={ElementRef} className={`reveal ${className}`}>
       {children}
     </div>
   );

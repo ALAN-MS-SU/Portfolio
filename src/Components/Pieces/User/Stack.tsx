@@ -30,7 +30,9 @@ export function Stack() {
             </h2>
           </Reveal>
           <Reveal>
-            <p className="text-lg text-justify">{Describe}</p>
+            <p className="text-lg text-justify text-text-primary-light">
+              {Describe}
+            </p>
           </Reveal>
         </div>
 
@@ -48,7 +50,9 @@ export function Stack() {
                     <h3 className={`${Colors[Color]} font-bold text-3xl`}>
                       {Name}
                     </h3>
-                    <p className="text-xl">{Describe}</p>
+                    <p className="text-xl text-text-primary-light">
+                      {Describe}
+                    </p>
                     <div className="flex flex-row justify-around w-8/10">
                       {Stack.map(({ Name, Icon }, index) => {
                         return (

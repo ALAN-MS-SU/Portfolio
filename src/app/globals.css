@@ -9,10 +9,12 @@
     --color-third: #f4b218;
     --color-bg: #eccaca;
     --color-bg-light: #f4f2ed;
+    --color-bg-technology-emphasis: #e3738d;
     --color-bg-emphasis: #fbdbe1;
     --color-bg-dark: #0d172c;
     --color-border-light: #f4adbb;
     --color-text-primary: #171717;
+    --color-text-primary-light: #625462;
     --color-text-secondary: #fff;
     --color-body: #fbeaed;
     --color-yes: #197c49;
@@ -81,11 +83,11 @@
   }
   @layer utilities {
     .reveal {
-      @apply opacity-0
+      @apply opacity-0;
     }
 
     .reveal.active {
-      @apply animate-user
+      @apply animate-user;
     }
   }
 }

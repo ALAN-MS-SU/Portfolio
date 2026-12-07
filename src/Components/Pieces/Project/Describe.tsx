@@ -38,7 +38,7 @@ export function DescribeProject({
             Visão Geral
           </h2>
           <p className="text-text-primary xl:text-[100%] md:text-sm text-[80%] text-justify">
-            &nbsp;&nbsp;{Describe}
+            &nbsp;&nbsp;{Describe.Full}
           </p>
         </div>
       </div>

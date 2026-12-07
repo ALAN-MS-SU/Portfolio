@@ -5,63 +5,60 @@ import { IconUrl } from "@/Constants";
 import Image from "next/image";
 export function NavButtons({
   Values,
-  Text = false,
-  Mode = "CO",
   Filters,
 }: {
-  Values: string[];
-  Text?: boolean;
-  Mode?: "OP" | "CO";
+  Values: { Name: string; Icon: string }[];
   Filters: RefObject<string[]>;
 }) {
+  let On: boolean;
   return (
-    <div className="flex flex-wrap gap-y-5 justify-center items-center sm:gap-x-[10px] gap-x-[5px] w-full px-5">
+    <div className="flex flex-wrap gap-y-5 justify-start items-center sm:gap-x-[10px] gap-x-[5px] w-full  px-15">
       {Values.map((Item, index) => {
+        On = Filters.current.some((filter) => {
+          return filter === Item.Name;
+        });
         return (
           <Button
-            Text={Text ? Item : undefined}
             key={index}
-            Mode={Mode}
-            className={`sm:w-[100px] sm:h-[60px] w-[70px] h-[40px] transition-all ease-in capitalize`}
-            On={
-              Filters.current.some((filter) => {
-                return filter === Item;
-              })
-                ? true
-                : false
-            }
+            className={`transition-all ease-in flex flex-row justify-center items-center p-4 border-2 border-bg-emphasis rounded-2xl gap-x-5 group cursor-pointer hover:bg-primary ${
+              On ? `bg-primary` : `bg-transparent`
+            }`}
             onClick={(e) => {
               if (
                 Filters.current.some((filter) => {
-                  return filter === Item;
+                  return filter === Item.Name;
                 })
               ) {
                 Filters.current = Filters.current.filter((filter) => {
-                  return filter !== Item;
+                  return filter !== Item.Name;
                 });
               } else {
-                Filters.current.push(Item);
+                Filters.current.push(Item.Name);
               }
-
-              if (Mode == "OP") {
-                e.currentTarget.classList.toggle("opacity-50");
-                e.currentTarget.classList.toggle("opacity-100");
-              }
-              if (Mode == "CO") {
-                e.currentTarget.classList.toggle("ButtonOff");
-                e.currentTarget.classList.toggle("ButtonOn");
-              }
+              e.currentTarget.classList.toggle("bg-transparent");
+              e.currentTarget.classList.toggle("bg-primary");
+              e.currentTarget.children
+                .item(1)
+                ?.classList.toggle("text-text-primary");
+              e.currentTarget.children
+                .item(1)
+                ?.classList.toggle("text-text-secondary");
             }}
           >
-            {!Text && (
-              <Image
-                height={0}
-                width={0}
-                src={`${IconUrl}${Item}`}
-                alt={Item}
-                className="h-full w-full transition-all ease-in hover:scale-125 cursor-pointer"
-              />
-            )}
+            <Image
+              height={0}
+              width={0}
+              src={`${IconUrl}${Item.Icon}`}
+              alt={Item.Name}
+              className="h-full w-12 rounded-lg"
+            />
+            <p
+              className={`text-sm ${
+                On ? `text-text-secondary` : `text-text-primary `
+              }  font-semibold group-hover:text-text-secondary `}
+            >
+              {Item.Name}
+            </p>
           </Button>
         );
       })}

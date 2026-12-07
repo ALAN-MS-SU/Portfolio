@@ -17,11 +17,13 @@ export function Button({
       className={
         children
           ? ` ${Mode == "OP" ? (On ? "opacity-100" : "opacity-50") : ""} ${className ? className : ""}`
-          : `flex flex-col ${
-              On ? "ButtonOn" : "ButtonOff"
-            } justify-center items-center transition-colors ease-in border-2 cursor-pointer p-3 rounded-xl lg:text-xl text-md font-bold text-nowrap ${
-              className ? className : ""
-            }`
+          : Text
+            ? `flex flex-col ${
+                On ? "ButtonOn" : "ButtonOff"
+              } justify-center items-center transition-colors ease-in border-2 cursor-pointer p-3 rounded-xl lg:text-xl text-md font-bold text-nowrap ${
+                className ? className : ""
+              }`
+            : ""
       }
       {...props}
     >

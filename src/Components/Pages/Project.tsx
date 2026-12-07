@@ -1,12 +1,12 @@
 "use client"
-import { projects } from "@/Constants";
+import { Projects } from "@/Constants";
 import { DescribeProject, Tags, Tittle, Links } from "../Pieces";
 import { Mobile, Web } from "@/Model/@Types";
 import { FaArrowLeftLong } from "react-icons/fa6";
 import { Button } from "../Pieces/Shared/Button";
 import { useRouter } from "next/navigation";
 export function ProjectView({ ID }: { ID: number }) {
-  const Project = projects[ID];
+  const Project = Projects[ID];
   const {
     Name,
     Describe,
@@ -31,7 +31,7 @@ export function ProjectView({ ID }: { ID: number }) {
       </Button>
       <Tittle Name={Name} />
       <DescribeProject
-        Mob={Plat.some((plat) => plat == "app") ? true : false}
+        Mob={Plat.some((plat) => plat == "App") ? true : false}
         Photo={Photo}
         Describe={Describe}
       />

@@ -1,24 +1,32 @@
+import { IconType } from "react-icons";
+
 export class Project {
   Name: string;
-  Describe: string;
+  Describe: {
+    Smart: string;
+    Full: string;
+  };
   Cover: string;
   Repository?: string;
-  Plat: ("app"|"api"|"site")[];
+  Plat: ("App" | "API" | "Site")[];
   Photo: string;
   Features: string[];
   Year: string;
-  Technology: string[];
+  Technology: { Name: string; Icon: string }[];
   Team: number | false;
   constructor(
     Name: string,
-    Describe: string,
+    Describe: {
+      Smart: string;
+      Full: string;
+    },
     Cover: string,
     Repository: string,
-    Plat: ("app"|"api"|"site")[],
+    Plat: ("App" | "API" | "Site")[],
     Photo: string,
     Features: string[],
     Year: string,
-    Technology: string[],
+    Technology: { Name: string; Icon: string }[],
     Team: number | false,
   ) {
     this.Name = Name;
@@ -37,14 +45,17 @@ export class Web extends Project {
   URL?: string;
   constructor(
     Name: string,
-    Describe: string,
+    Describe: {
+      Smart: string;
+      Full: string;
+    },
     Cover: string,
     Features: string[],
     Repository: string,
-    Plat: ("app"|"api"|"site")[],
+    Plat: ("App" | "API" | "Site")[],
     Photo: string,
     Year: string,
-    Technology: string[],
+    Technology: { Name: string; Icon: string }[],
     Team: number | false,
     URL?: string,
   ) {
@@ -67,14 +78,17 @@ export class Mobile extends Project {
   Download?: string;
   constructor(
     Name: string,
-    Describe: string,
+    Describe: {
+      Smart: string;
+      Full: string;
+    },
     Cover: string,
     Features: string[],
     Repository: string,
-    Plat: ("app"|"api"|"site")[],
+    Plat: ("App" | "API" | "Site")[],
     Photo: string,
     Year: string,
-    Technology: string[],
+    Technology: { Name: string; Icon: string }[],
     Team: number | false,
     Download?: string,
   ) {
@@ -93,10 +107,8 @@ export class Mobile extends Project {
     this.Download = Download;
   }
 }
-export interface FilterItems {
-  languages: string[];
-  Frameworks: string[];
-  Types: string[];
-  Databases: string[];
-  Others: string[];
+export interface Items {
+  Name: string;
+  Icon: IconType;
+  Items: { Name: string; Icon: string }[];
 }

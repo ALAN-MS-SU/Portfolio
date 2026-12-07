@@ -31,7 +31,7 @@ export async function UserSection() {
           {Name}
         </h2> 
       </div> */}
-      <p className="xl:text-xl lg:text-lg text-sm w-210 text-center animate-user opacity-0 [animation-delay:1100ms]">
+      <p className="xl:text-xl lg:text-lg text-sm w-210 text-center text-text-primary-light animate-user opacity-0 [animation-delay:1100ms]">
         {Describe}
       </p>
       <div className="flex flex-row justify-center items-center gap-x-10 opacity-0 animate-user [animation-delay:1100ms]">

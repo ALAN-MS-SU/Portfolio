@@ -12,8 +12,8 @@ const nextConfig = {
       },
       {
         protocol: "https",
-        hostname: "go-skill-icons.vercel.app",
-        pathname: "/api/icons/**",
+        hostname: "skillicons.dev",
+        pathname: "/icons/**",
       },
     ],
   },

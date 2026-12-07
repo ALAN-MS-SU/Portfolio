@@ -6,7 +6,7 @@ import { FaPeopleGroup } from "react-icons/fa6";
 import { LiaLaptopCodeSolid } from "react-icons/lia";
 import { LuBlocks } from "react-icons/lu";
 import { GoGear } from "react-icons/go";
-import { projects } from "./Projects";
+import { Projects } from "./Projects";
 export const GitUser: User = {
   Name: "Alan Martins",
   PhotoUrl: "https://avatars.githubusercontent.com/u/183554060?v=4",
@@ -17,7 +17,7 @@ export const GitUser: User = {
     "Sou um Desenvolvedor Full Stack, com foco em Back-End, mas também possuo experiência em Front-End. Estou sempre buscando melhorar minhas habilidades técnicas e interpessoais para evoluir os projetos dos quais participo e também me tornar uma pessoa melhor.",
   Statistics: [
     { Name: "Anos de Estudos", Statistic: 5, Icon: VscDeveloperTools },
-    { Name: "Projetos", Statistic: projects.length, Icon: HiOutlineRocketLaunch },
+    { Name: "Projetos", Statistic: Projects.length, Icon: HiOutlineRocketLaunch },
     { Name: "Empresas Atendidas", Statistic: 1, Icon: FaPeopleGroup },
   ],
 };

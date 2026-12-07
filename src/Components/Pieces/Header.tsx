@@ -9,12 +9,12 @@ export function Header() {
     { Href: "/#Contact", Text: "Contatos" },
   ];
   return (
-    <header className="bg-primary p-5 fixed w-full top-0 z-20 translate-y-[-100%] animate-header [animation-delay:700ms]">
+    <header className="bg-primary p-5 fixed w-full top-0 z-20 translate-y-[-100%] animate-header [animation-delay:700ms] h-15">
       {/* <h1 className="text-text-secondary font-bold text-center flex md:flex-row flex-col justify-center lg:text-4xl sm:text-2xl text-xl p-2">
         {Name}<span className="md:block hidden">&nbsp; | &nbsp;</span><span>{Acting}</span>
       </h1> */}
-      <nav>
-        <ul className="flex flex-row justify-center items-center gap-x-10">
+      <nav className="h-full">
+        <ul className="flex flex-row justify-center h-full items-center gap-x-10">
           {Nav.map(({ Href, Text }, index) => {
             return (
               <li

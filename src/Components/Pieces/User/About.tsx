@@ -34,12 +34,12 @@ export function About() {
           </Reveal>
           <Reveal>
             <div className="flex flex-col gap-y-10">
-              <p className="text-lg text-justify">
+              <p className="text-lg text-text-primary-light text-justify">
                 {P1.map(({ Item }) => {
                   return Item;
                 })}
               </p>
-              <p className="text-lg text-justify">
+              <p className="text-lg text-text-primary-light text-justify">
                 {P2.map(({ Item }) => {
                   return Item;
                 })}
@@ -70,7 +70,9 @@ export function About() {
                     >
                       <Icon className={`text-7xl ${Colors[Color]}`} />
                       <h3 className="font-bold text-3xl w-full">{Name}</h3>
-                      <p className="w-full text-lg">{Statistic}</p>
+                      <p className="w-full text-lg text-text-primary-light">
+                        {Statistic}
+                      </p>
                     </div>
                   );
                 })}
