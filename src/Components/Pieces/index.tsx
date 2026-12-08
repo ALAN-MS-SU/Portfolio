@@ -8,7 +8,7 @@ export * from "./Project/Describe";
 export * from "./Project/Links";
 export * from "./User/UserSection";
 export * from "./Shared/HR";
-export * from "./User/SocialMedia";
+export * from "./User/Contact";
 export * from "./Shared/NavButtons";
 export * from "./Shared/Pagination";
 export * from "./Project/Table";

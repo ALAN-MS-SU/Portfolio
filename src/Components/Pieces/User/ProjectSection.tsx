@@ -8,7 +8,6 @@ import { IoIosArrowDown } from "react-icons/io";
 import { IoFunnelOutline } from "react-icons/io5";
 import { Reveal } from "../Animate/Reveal";
 export function ViewProjects({ Query }: { Query: string[] }) {
-  const BoxesDiv = useRef(null);
   const FilterDiv = useRef(null);
   const { NotFound, Tittle, HeadLine, Describe, FilterText } = ProjectSec;
   const [Filter, SetFilter] = useState<string[]>(Query);

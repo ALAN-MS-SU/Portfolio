@@ -6,7 +6,7 @@ export function Header() {
     { Href: "/#About", Text: "Sobre" },
     { Href: "/#Stack", Text: "Stack" },
     { Href: "/#Projects", Text: "Projetos" },
-    { Href: "/#Contact", Text: "Contatos" },
+    { Href: "/#Contact", Text: "Contato" },
   ];
   return (
     <header className="bg-primary p-5 fixed w-full top-0 z-20 translate-y-[-100%] animate-header [animation-delay:700ms] h-15">

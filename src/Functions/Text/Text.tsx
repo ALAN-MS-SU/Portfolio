@@ -3,7 +3,7 @@ export function MapEmphasis({
   className,
 }: { Text: string } & Required<Pick<HTMLElement, "className">>) {
   const P: { Item: React.ReactNode }[] = [];
-  Text.split("?").map((text, index) => {
+  Text.split("#").map((text, index) => {
     if (index % 2 === 0) {
       P.push({ Item: <span key={index}>{text}</span> });
       return;

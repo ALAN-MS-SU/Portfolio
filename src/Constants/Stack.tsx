@@ -7,7 +7,7 @@ import { BsStars } from "react-icons/bs";
 import { StackSec } from "@/Model/@Types/Stack";
 export const StackSection: StackSec = {
   Tittle: "Minha Stack",
-  HeadLine: "Tecnologias que ?eu domino.?",
+  HeadLine: "Tecnologias que #eu domino.#",
   Describe:
     "Desenvolvo aplicações completas, do Front-End ao Back-End, utilizando as melhores ferramentas do mercado.",
   Emphasis: {

@@ -1,7 +1,7 @@
 import {
   Header,
   HR,
-  SocialMedia,
+  Contact,
   Stack,
   UserSection,
   ViewProjects,
@@ -20,7 +20,7 @@ export async function HomePage({Query}:{Query:string[]}) {
       <HR />
       <ViewProjects Query={Query} />
       <HR />
-      <SocialMedia />
+      <Contact />
     </>
   );
 }
