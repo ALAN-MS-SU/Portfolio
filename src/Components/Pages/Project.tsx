@@ -1,12 +1,8 @@
 "use client";
 import { Projects } from "@/Constants";
 import { Mobile, Web } from "@/Model/@Types";
-import { FaArrowLeftLong } from "react-icons/fa6";
-import { Button } from "../Pieces/Shared/Button";
-import { useRouter } from "next/navigation";
 import { Main } from "../Pieces/Project/Main";
 import { Infs } from "../Pieces/Project/Infs";
-import { ProjectPage } from "@/Constants/ProjectPage";
 import { Header } from "../Pieces";
 export function ProjectView({ ID }: { ID: number }) {
   const Project = Projects[ID];
@@ -24,7 +20,7 @@ export function ProjectView({ ID }: { ID: number }) {
   const Download = (Project as Mobile).Download;
   return (
     <>
-      <Header />
+      <Header Animate={false} />
       <div className="relative flex flex-row w-full h-full px-10 pt-20 gap-x-15">
         {/* <Button
         onClick={Router.back}

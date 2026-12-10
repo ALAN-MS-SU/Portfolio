@@ -1,6 +1,7 @@
+"use client"
 import { GitUser } from "@/Constants";
 import { LinkStyle } from "../Shared/Link";
-export async function UserSection() {
+export function UserSection() {
   const { Name, Describe, Acting, Available, Statistics } = GitUser;
   return (
     <section

@@ -1,3 +1,4 @@
+"use client"
 import {
   Header,
   HR,
@@ -7,7 +8,7 @@ import {
   ViewProjects,
 } from "@/Components/Pieces";
 import { About } from "../Pieces/User/About";
-export async function HomePage({Query}:{Query:string[]}) {
+export function HomePage({Query}:{Query:string[]}) {
 
   return (
     <>

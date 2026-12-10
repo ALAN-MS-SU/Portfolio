@@ -2,6 +2,8 @@
 
 import { DetailedHTMLProps, HTMLAttributes, useEffect, useRef } from "react";
 
+import { usePathname } from "next/navigation";
+
 export function Reveal({
   children,
   className,
@@ -10,7 +12,22 @@ export function Reveal({
   "className"
 >) {
   const ElementRef = useRef<HTMLDivElement>(null);
+  const pathname = usePathname();
+
   useEffect(() => {
+    const Element = ElementRef.current;
+
+    if (!Element) return;
+
+    const CheckVisibility = () => {
+      const Rect = Element.getBoundingClientRect();
+
+      if (Rect.top < window.innerHeight && Rect.bottom > 0) {
+        Element.classList.add("active");
+        Observer.unobserve(Element);
+      }
+    };
+
     const Observer = new IntersectionObserver(
       ([Entry]) => {
         if (Entry.isIntersecting) {
@@ -19,14 +36,21 @@ export function Reveal({
         }
       },
       {
-        threshold: 0.2,
+        threshold: 0,
       },
     );
-    if (ElementRef.current) {
-      Observer.observe(ElementRef.current);
-    }
-    return () => Observer.disconnect();
-  }, []);
+
+    Observer.observe(Element);
+
+    CheckVisibility();
+
+    window.addEventListener("pageshow", CheckVisibility);
+
+    return () => {
+      Observer.disconnect();
+      window.removeEventListener("pageshow", CheckVisibility);
+    };
+  }, [pathname]);
 
   return (
     <div ref={ElementRef} className={`reveal ${className}`}>
