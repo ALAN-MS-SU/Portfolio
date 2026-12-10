@@ -65,13 +65,13 @@ export function ViewProjects({ Query }: { Query: string[] }) {
     <section className="flex flex-col items-center min-h-screen" id="Projects">
       <Reveal>
         <div className="flex flex-row justify-start items-center gap-x-5 mb-3">
-          <h1 className="text-lg font-bold text-primary ">{Tittle}</h1>
+          <h1 className="md:text-lg text-xl font-bold text-primary ">{Tittle}</h1>
           <div className="bg-primary h-[2px] w-23" />
         </div>
       </Reveal>
       <Reveal>
-        <h2 className="text-6xl text-center mb-5 font-bold">{HeadLine}</h2>
-        <p className="text-lg text-justify text-text-primary-light">
+        <h2 className="md:text-6xl text-7xl text-center mb-5 font-bold">{HeadLine}</h2>
+        <p className="md:text-lg text-xl text-justify text-text-primary-light">
           {Describe}
         </p>
       </Reveal>
@@ -82,12 +82,12 @@ export function ViewProjects({ Query }: { Query: string[] }) {
       >
         <Reveal>
           <button
-            className="flex flex-row justify-between items-center bg-transparent text-primary font-semibold border-2 border-primary py-3 text-xl rounded-2xl px-3 gap-x-10 z-0 transition-all ease-in hover:bg-primary hover:text-text-secondary mt-5 cursor-pointer"
+            className="flex flex-row justify-between items-center bg-transparent text-primary font-semibold border-2 border-primary py-3 lg:text-xl text-2xl rounded-2xl px-3 gap-x-10 z-0 transition-all ease-in hover:bg-primary hover:text-text-secondary mt-5 cursor-pointer"
             onClick={OpenFilter}
           >
-            <IoFunnelOutline className="text-2xl" />
+            <IoFunnelOutline className="lg:text-2xl text-3xl" />
             {FilterText}
-            <IoIosArrowDown className="text-2xl" />
+            <IoIosArrowDown className="lg:text-2xl text-3xl" />
           </button>
         </Reveal>
         <PoPapFilter
@@ -108,7 +108,7 @@ export function ViewProjects({ Query }: { Query: string[] }) {
               {NotFound}
             </h2>
           ) : (
-            <div className="w-full gap-y-[30px] pl-4 pr-4 xl:grid-cols-3 lg:grid-cols-2 grid-cols-1 row-auto grid justify-items-center">
+            <div className="w-full gap-y-[30px] lg:px-4 px-2 xl:grid-cols-3 lg:grid-cols-2 grid-cols-1 row-auto grid justify-items-center">
               {Boxes[Pagination].map((Project, index) => {
                 if (Project)
                   return (

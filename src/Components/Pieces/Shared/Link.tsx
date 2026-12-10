@@ -22,7 +22,7 @@ export function LinkStyle({
           ? ` ${className ? className : ""}`
           : `flex flex-col ${
               On ? "ButtonOn" : "ButtonOff"
-            } justify-center items-center transition-colors ease-in border-2 cursor-pointer p-3 rounded-xl lg:text-xl text-md font-bold text-nowrap ${
+            } justify-center items-center transition-colors ease-in border-2 cursor-pointer p-3 rounded-xl md:text-xl text-2xl  font-bold text-nowrap ${
               className ? className : ""
             }`
       }

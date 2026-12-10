@@ -15,6 +15,8 @@ export const ProjectSec = {
   Describe: "Confira alguns dos projetos que já desenvolvi.",
   NotFound: "Nada foi encontrado",
   FilterText: "Filtros",
+  Button: "Ver projeto",
+  PhotoUrl: "/Cover/",
 };
 
 export const Projects: (Web | Mobile)[] = [

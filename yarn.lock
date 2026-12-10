@@ -2929,6 +2929,11 @@ typescript@^5:
   resolved "https://registry.npmjs.org/typescript/-/typescript-5.8.3.tgz"
   integrity sha512-p1diW6TqL9L07nNxvRMM7hMMw4c5XOo/1ibL4aAIGmSAt9slTE1Xgw5KWuof2uTOvCg9BY7ZRi+GaF+7sfgPeQ==
 
+ui-scaler@^2.4.4:
+  version "2.4.4"
+  resolved "https://registry.yarnpkg.com/ui-scaler/-/ui-scaler-2.4.4.tgz#2581499e4c7cfd4adc031bf104a7bec7bbac28b2"
+  integrity sha512-4bdcIatI2M72wBCM8M7yO8WYq2GJZcopIX3Oa6hyqI/Ff9Yns9IVAWd4HuM7IIdL+C//KmxLqaZinn5LMVYY1A==
+
 unbox-primitive@^1.1.0:
   version "1.1.0"
   resolved "https://registry.npmjs.org/unbox-primitive/-/unbox-primitive-1.1.0.tgz"
