@@ -6,6 +6,10 @@ export type User = {
   Describe: string;
   Available: string;
   Acting: string;
+  Buttons: {
+    Projects: string;
+    Contacts: string;
+  };
   MainJobs: string[];
   Statistics: {
     Name: string;

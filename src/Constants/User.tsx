@@ -12,13 +12,29 @@ export const GitUser: User = {
   PhotoUrl: "https://avatars.githubusercontent.com/u/183554060?v=4",
   MainJobs: ["Sites", "Aplicativos", "APIs"],
   Acting: "Desenvolvedor Full-Stack",
-  Available: "Disponível para projetos",
+  Available: "Disponível para novos projetos",
   Describe:
-    "Sou um Desenvolvedor Full Stack, com foco em Back-End, mas também possuo experiência em Front-End. Estou sempre buscando melhorar minhas habilidades técnicas e interpessoais para evoluir os projetos dos quais participo e também me tornar uma pessoa melhor.",
+    "Transformo ideias e necessidades em soluções digitais funcionais, seguras e bem estruturadas. Sou desenvolvedor Full-Stack com foco em Back-End, atuando também no desenvolvimento de interfaces modernas e responsivas. Gosto de entender os desafios de cada projeto, encontrar soluções eficientes e construir sistemas que simplificam processos e geram valor. Estou sempre aprimorando minhas habilidades para entregar resultados cada vez melhores.",
+  Buttons: {
+    Projects: "Ver Projetos",
+    Contacts: "Entrar em Contato",
+  },
   Statistics: [
-    { Name: "Anos de Estudos", Statistic: 5, Icon: VscDeveloperTools },
-    { Name: "Projetos", Statistic: Projects.length, Icon: HiOutlineRocketLaunch },
-    { Name: "Empresas Atendidas", Statistic: 1, Icon: FaPeopleGroup },
+    {
+      Name: "Anos de Estudos",
+      Statistic: 5,
+      Icon: VscDeveloperTools,
+    },
+    {
+      Name: "Projetos Desenvolvidos",
+      Statistic: Projects.length,
+      Icon: HiOutlineRocketLaunch,
+    },
+    {
+      Name: "Empresas Atendidas",
+      Statistic: 1,
+      Icon: FaPeopleGroup,
+    },
   ],
 };
 
