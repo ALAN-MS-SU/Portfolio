@@ -11,5 +11,5 @@ export * from "./Shared/HR";
 export * from "./User/Contact";
 export * from "./Shared/NavButtons";
 export * from "./Shared/Pagination";
-export * from "./Project/Table";
+export * from "./Project/StackDiv";
 export * from "./User/Stack";

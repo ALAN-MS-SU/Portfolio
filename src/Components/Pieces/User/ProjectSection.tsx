@@ -25,8 +25,8 @@ export function ViewProjects({ Query }: { Query: string[] }) {
             return Project;
           if (
             Filter.some((filter) => {
-              return Project.Plat.some((Plat) => {
-                return Plat === filter;
+              return Project.Flags.some((Flags) => {
+                return Flags.Name === filter;
               });
             })
           )
@@ -82,7 +82,7 @@ export function ViewProjects({ Query }: { Query: string[] }) {
       >
         <Reveal>
           <button
-            className="flex flex-row justify-between items-center bg-transparent text-primary font-semibold border-2 border-primary py-3 text-xl rounded-2xl px-3 gap-x-10 transition-all ease-in hover:bg-primary hover:text-text-secondary mt-5"
+            className="flex flex-row justify-between items-center bg-transparent text-primary font-semibold border-2 border-primary py-3 text-xl rounded-2xl px-3 gap-x-10 z-0 transition-all ease-in hover:bg-primary hover:text-text-secondary mt-5 cursor-pointer"
             onClick={OpenFilter}
           >
             <IoFunnelOutline className="text-2xl" />

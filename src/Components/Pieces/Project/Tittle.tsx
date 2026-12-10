@@ -1,10 +1,18 @@
 import { Project } from "../../../Model/@Types";
-export function Tittle({ Name }: Pick<Project, "Name">) {
+export function Tittle({ Name: { Tittle, SubTittle } }: Pick<Project, "Name">) {
   return (
-    <div className="flex flex-col justify-center items-center my-3 md:mt-3 mt-12 ">
-      <h1 className="xl:text-6xl lg:text-4xl md:text-3xl sm:text-xl text-[100%] text-text-primary text-center font-bold">
-        {Name}
+    <div className="flex flex-col justify-start items-start mt-5">
+      <h1 className="text-5xl text-text-primary text-start font-bold">
+        {Tittle}
       </h1>
+      <h2 className="text-lg text-text-primary-light font-semibold mt-3">
+        {SubTittle}
+      </h2>
+      <div className="flex flex-row my-2">
+        <div className="bg-primary h-1 w-25 rounded-l-full" />
+        <div className="bg-secondary h-1 w-25" />
+        <div className="bg-third h-1 w-25 rounded-r-full" />
+      </div>
     </div>
   );
 }

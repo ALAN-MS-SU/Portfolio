@@ -1,4 +1,5 @@
 "use client";
+import { ProjectPage } from "@/Constants/ProjectPage";
 import { Project } from "../../../Model/@Types";
 import Image from "next/image";
 export function DescribeProject({
@@ -6,6 +7,7 @@ export function DescribeProject({
   Photo,
   Mob,
 }: Pick<Project, "Describe" | "Photo"> & { Mob?: boolean }) {
+  const {Describe:{View,About}}= ProjectPage
   return (
     <div className="flex flex-row justify-center items-center mb-2">
       <div
@@ -18,7 +20,7 @@ export function DescribeProject({
          @container`}
         >
           <h2 className="min-[610px]:text-xl lg:text-lg text-[100%] font-bold absolute top-1 left-2 md:left-8">
-            Visualização
+            {View}
           </h2>
           <div
             className={`${Mob ? "@xl:w-2/6 @lg:w-3/8 @md:w-4/10 @sm:w-1/2 w-7/10 " : "w-full "} h-full  relative`}
@@ -35,7 +37,7 @@ export function DescribeProject({
         </div>
         <div className="lg:w-5/10 md:w-8/10 w-full md:p-8 p-4 lg:h-[400px] h-auto relative bg-bg rounded-xl">
           <h2 className="min-[610px]:text-xl text-lg mb-[20px] font-bold">
-            Visão Geral
+            {About}
           </h2>
           <p className="text-text-primary xl:text-[100%] md:text-sm text-[80%] text-justify">
             &nbsp;&nbsp;{Describe.Full}

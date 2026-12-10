@@ -1,18 +1,21 @@
+"use client";
 import Link from "next/link";
+import { Button } from "./Shared/Button";
+import { FaArrowLeftLong } from "react-icons/fa6";
+import { useRouter } from "next/navigation";
+import { HeaderTexts } from "@/Constants/Header";
 
 export function Header() {
-  const Nav = [
-    { Href: "/#Initiation", Text: "Início" },
-    { Href: "/#About", Text: "Sobre" },
-    { Href: "/#Stack", Text: "Stack" },
-    { Href: "/#Projects", Text: "Projetos" },
-    { Href: "/#Contact", Text: "Contato" },
-  ];
+  const { Nav } = HeaderTexts;
+  const Router = useRouter();
   return (
-    <header className="bg-primary p-5 fixed w-full top-0 z-20 translate-y-[-100%] animate-header [animation-delay:700ms] h-15">
-      {/* <h1 className="text-text-secondary font-bold text-center flex md:flex-row flex-col justify-center lg:text-4xl sm:text-2xl text-xl p-2">
-        {Name}<span className="md:block hidden">&nbsp; | &nbsp;</span><span>{Acting}</span>
-      </h1> */}
+    <header className="bg-primary p-5 fixed w-full top-0 translate-y-[-100%] z-50 animate-header [animation-delay:700ms] h-15 ">
+      <Button
+        onClick={Router.back}
+        className="absolute flex flex-row justify-center gap-x-3 outline-none items-center transition-colors ease-in border-2 border-text-secondary cursor-pointer p-3 rounded-full text-xl font-bold text-nowrap left-15 top-1.5 hover:bg-text-secondary group bg-transparent"
+      >
+        <FaArrowLeftLong className="w-full text-text-secondary group-hover:text-primary" />
+      </Button>
       <nav className="h-full">
         <ul className="flex flex-row justify-center h-full items-center gap-x-10">
           {Nav.map(({ Href, Text }, index) => {

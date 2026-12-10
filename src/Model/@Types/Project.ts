@@ -1,31 +1,36 @@
 import { IconType } from "react-icons";
 
 export class Project {
-  Name: string;
+  Name: {
+    Tittle: string;
+    SubTittle: string;
+  };
   Describe: {
     Smart: string;
     Full: string;
   };
   Cover: string;
   Repository?: string;
-  Plat: ("App" | "API" | "Site")[];
+  Flags: { Name: string; Icon: IconType }[];
   Photo: string;
   Features: string[];
-  Year: string;
   Technology: { Name: string; Icon: string }[];
   Team: number | false;
   constructor(
-    Name: string,
+    Name: {
+      Tittle: string;
+      SubTittle: string;
+    },
     Describe: {
       Smart: string;
       Full: string;
     },
     Cover: string,
     Repository: string,
-    Plat: ("App" | "API" | "Site")[],
+    Flags: { Name: string; Icon: IconType }[],
     Photo: string,
     Features: string[],
-    Year: string,
+
     Technology: { Name: string; Icon: string }[],
     Team: number | false,
   ) {
@@ -34,9 +39,8 @@ export class Project {
     this.Cover = Cover;
     this.Features = Features;
     this.Repository = Repository;
-    this.Plat = Plat;
+    this.Flags = Flags;
     this.Photo = Photo;
-    this.Year = Year;
     this.Technology = Technology;
     this.Team = Team;
   }
@@ -44,7 +48,10 @@ export class Project {
 export class Web extends Project {
   URL?: string;
   constructor(
-    Name: string,
+    Name: {
+      Tittle: string;
+      SubTittle: string;
+    },
     Describe: {
       Smart: string;
       Full: string;
@@ -52,9 +59,9 @@ export class Web extends Project {
     Cover: string,
     Features: string[],
     Repository: string,
-    Plat: ("App" | "API" | "Site")[],
+    Flags: { Name: string; Icon: IconType }[],
     Photo: string,
-    Year: string,
+
     Technology: { Name: string; Icon: string }[],
     Team: number | false,
     URL?: string,
@@ -64,10 +71,9 @@ export class Web extends Project {
       Describe,
       Cover,
       Repository,
-      Plat,
+      Flags,
       Photo,
       Features,
-      Year,
       Technology,
       Team,
     );
@@ -77,7 +83,10 @@ export class Web extends Project {
 export class Mobile extends Project {
   Download?: string;
   constructor(
-    Name: string,
+    Name: {
+      Tittle: string;
+      SubTittle: string;
+    },
     Describe: {
       Smart: string;
       Full: string;
@@ -85,9 +94,9 @@ export class Mobile extends Project {
     Cover: string,
     Features: string[],
     Repository: string,
-    Plat: ("App" | "API" | "Site")[],
+    Flags: { Name: string; Icon: IconType }[],
     Photo: string,
-    Year: string,
+
     Technology: { Name: string; Icon: string }[],
     Team: number | false,
     Download?: string,
@@ -97,10 +106,9 @@ export class Mobile extends Project {
       Describe,
       Cover,
       Repository,
-      Plat,
+      Flags,
       Photo,
       Features,
-      Year,
       Technology,
       Team,
     );

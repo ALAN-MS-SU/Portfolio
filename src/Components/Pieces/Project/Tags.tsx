@@ -1,5 +1,5 @@
 import { Project } from "../../../Model/@Types";
-import { Table } from "@/Components/Pieces";
+import { StackDiv } from "@/Components/Pieces";
 import { IoPersonSharp } from "react-icons/io5";
 import { IoPeopleSharp } from "react-icons/io5";
 export function Tags({
@@ -79,7 +79,7 @@ export function Tags({
               "w-full flex flex-col items-center justify-center h-full"
             }
           >
-            <Table Technologies={Technology} />
+            <StackDiv Technologies={Technology} />
           </div>
         </div>
       </div>

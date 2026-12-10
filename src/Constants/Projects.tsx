@@ -4,6 +4,9 @@ import { VscLayers } from "react-icons/vsc";
 import { BsBox } from "react-icons/bs";
 import { BsDatabase } from "react-icons/bs";
 import { HiOutlineWrench } from "react-icons/hi2";
+import { IoCodeSlash } from "react-icons/io5";
+import { MdOutlineSmartphone, MdOutlineCalendarMonth } from "react-icons/md";
+import { CiGlobe } from "react-icons/ci";
 export const LengthDiv = 3;
 
 export const ProjectSec = {
@@ -16,10 +19,13 @@ export const ProjectSec = {
 
 export const Projects: (Web | Mobile)[] = [
   {
-    Name: "Espaço Terapêutico Cleide Mendes",
+    Name: {
+      Tittle: "Espaço Terapêutico Cleide Mendes",
+      SubTittle: "Uma plataforma para simplificar a gestão de clínicas.",
+    },
     Describe: {
       Smart: "Gestão completa para clínicas e consultórios.",
-      Full: "Sistema de gestão desenvolvido para uma clínica real, projetado para substituir processos manuais e centralizar a administração do negócio em uma única plataforma. Pacientes podem agendar, remarcar e cancelar consultas, enquanto funcionários acompanham atendimentos e gerenciam seus pacientes. A área administrativa oferece controle financeiro, gerenciamento de funcionários, salários e despesas, além de gráficos dinâmicos que facilitam a análise dos resultados da clínica. A segurança também é uma prioridade: o sistema conta com autenticação JWT, verificação em duas etapas (2FA) com códigos TOTP enviados por e-mail e Redis para gerenciamento de sessões, validações temporárias e limitação de requisições.",
+      Full: "Sistema de gestão desenvolvido para uma clínica real, projetado para substituir processos manuais e centralizar a administração do negócio em uma única Flagsaforma. Pacientes podem agendar, remarcar e cancelar consultas, enquanto funcionários acompanham atendimentos e gerenciam seus pacientes. A área administrativa oferece controle financeiro, gerenciamento de funcionários, salários e despesas, além de gráficos dinâmicos que facilitam a análise dos resultados da clínica. A segurança também é uma prioridade: o sistema conta com autenticação JWT, verificação em duas etapas (2FA) com códigos TOTP enviados por e-mail e Redis para gerenciamento de sessões, validações temporárias e limitação de requisições.",
     },
     Cover: "ETCM.png",
     Features: [
@@ -31,10 +37,13 @@ export const Projects: (Web | Mobile)[] = [
       "Gestão de funcionários, salários e despesas",
       "Sistema de mensagens internas",
     ],
-    Plat: ["Site", "API"],
+    Flags: [
+      { Name: "Site", Icon: CiGlobe },
+      { Name: "API", Icon: IoCodeSlash },
+      { Name: "2025", Icon: MdOutlineCalendarMonth },
+    ],
     Photo: "ETCM.jpeg",
     Repository: undefined,
-    Year: "2025",
     Technology: [
       { Name: "Next.js", Icon: "nextjs" },
       { Name: "TypeScript", Icon: "ts" },
@@ -56,7 +65,10 @@ export const Projects: (Web | Mobile)[] = [
     URL: undefined,
   },
   {
-    Name: "Authenticator JWT",
+    Name: {
+      Tittle: "Authenticator JWT",
+      SubTittle: "Segurança e controle de acesso em uma única API.",
+    },
     Describe: {
       Smart: "API de autenticação com JWT e 2FA.",
       Full: "API de autenticação desenvolvida para oferecer gerenciamento de usuários com segurança e controle de acesso. Implementa autenticação baseada em JWT e verificação em duas etapas (2FA) utilizando códigos TOTP, compatíveis com aplicativos como Google Authenticator. Para simplificar a configuração, a API gera QR Codes automaticamente para vincular os autenticadores. O Redis complementa a arquitetura, gerenciando sessões e validações temporárias de forma eficiente.",
@@ -70,10 +82,12 @@ export const Projects: (Web | Mobile)[] = [
       "Cadastro, consulta, edição e remoção de usuários",
       "Gerenciamento de sessões e validações com Redis",
     ],
-    Plat: ["API"],
+    Flags: [
+      { Name: "API", Icon: IoCodeSlash },
+      { Name: "2026", Icon: MdOutlineCalendarMonth },
+    ],
     Photo: "AUJWT.png",
     Repository: "https://github.com/ALAN-MS-SU/Authenticator-JWT",
-    Year: "2026",
     Technology: [
       { Name: "Csharp", Icon: "cs" },
       { Name: ".NET", Icon: "dotnet" },
@@ -86,8 +100,14 @@ export const Projects: (Web | Mobile)[] = [
     URL: undefined,
   },
   {
-    Name: "Calendário Etec",
-    Plat: ["App"],
+    Name: {
+      Tittle: "Calendário Etec",
+      SubTittle: "Organização escolar direto no dispositivo.",
+    },
+    Flags: [
+      { Name: "App", Icon: MdOutlineSmartphone },
+      { Name: "2024", Icon: MdOutlineCalendarMonth },
+    ],
     Photo: "EtecCalendar.png",
     Describe: {
       Smart: "Organização de turmas e eventos escolares.",
@@ -104,19 +124,20 @@ export const Projects: (Web | Mobile)[] = [
     Repository: "https://github.com/ALAN-MS-SU/Etec-Calendar",
     Download:
       "https://github.com/ALAN-MS-SU/Etec-Calendar/releases/download/APK/Etec-Calendario.apk",
-    Year: "2024",
     Team: false,
     Technology: [
       { Name: "Csharp", Icon: "cs" },
       { Name: ".NET", Icon: "dotnet" },
       { Name: "Git", Icon: "git" },
-      { Name: "Android", Icon: "android" },
       { Name: "Apple", Icon: "apple" },
       { Name: "Visual Studio", Icon: "visualstudio" },
     ],
   },
   {
-    Name: "User Control",
+    Name: {
+      Tittle: "User Control",
+      SubTittle: "Controle de usuários com permissões bem definidas.",
+    },
     Describe: {
       Smart: "Gerenciamento de usuários e permissões.",
       Full: "Sistema de gerenciamento de usuários com autenticação e autorização baseadas em permissões. Desenvolvido com Node.js, React e PostgreSQL, permite que usuários gerenciem suas próprias informações, enquanto administradores possuem acesso a recursos avançados de gerenciamento. A aplicação implementa diferentes níveis de acesso, operações completas de CRUD e proteção de senhas por hash. Também conta com regras específicas de autorização para impedir ações indevidas, como a exclusão de outros administradores.",
@@ -131,7 +152,6 @@ export const Projects: (Web | Mobile)[] = [
     ],
     Photo: "UserControl.png",
     Repository: "https://github.com/ALAN-MS-SU/User-Control/tree/main",
-    Year: "2024",
     Technology: [
       { Name: "HTML", Icon: "html" },
       { Name: "CSS", Icon: "css" },
@@ -146,17 +166,27 @@ export const Projects: (Web | Mobile)[] = [
       { Name: "Docker", Icon: "docker" },
       { Name: "Jest", Icon: "jest" },
     ],
-    Plat: ["Site", "API"],
+    Flags: [
+      { Name: "Site", Icon: CiGlobe },
+      { Name: "API", Icon: IoCodeSlash },
+      { Name: "2024", Icon: MdOutlineCalendarMonth },
+    ],
     Team: false,
     URL: undefined,
   },
   {
-    Name: "Movie Vote",
-    Plat: ["Site"],
+    Name: {
+      Tittle: "Movie Vote",
+      SubTittle: "Uma experiência dinâmica de votação de filmes.",
+    },
+    Flags: [
+      { Name: "Site", Icon: CiGlobe },
+      { Name: "2024", Icon: MdOutlineCalendarMonth },
+    ],
     Photo: "Urna.png",
     Describe: {
       Smart: "Sistema interativo de votação para filmes.",
-      Full: "Plataforma de votação inspirada em sistemas de ranking de jogos, na qual usuários podem votar em seus filmes favoritos e acompanhar os resultados em tempo real. A interface atualiza automaticamente a visualização conforme novos votos são registrados, enquanto um gráfico apresenta a distribuição dos votos entre as opções. Um projeto focado na interação com o usuário, manipulação de dados e atualização dinâmica de interfaces.",
+      Full: "Flagsaforma de votação inspirada em sistemas de ranking de jogos, na qual usuários podem votar em seus filmes favoritos e acompanhar os resultados em tempo real. A interface atualiza automaticamente a visualização conforme novos votos são registrados, enquanto um gráfico apresenta a distribuição dos votos entre as opções. Um projeto focado na interação com o usuário, manipulação de dados e atualização dinâmica de interfaces.",
     },
     Cover: "Urna.png",
     Features: [
@@ -168,7 +198,6 @@ export const Projects: (Web | Mobile)[] = [
     ],
     Repository: "https://github.com/ALAN-MS-SU/Urna",
     URL: "https://urna.vercel.app",
-    Year: "2024",
     Technology: [
       { Name: "HTML", Icon: "html" },
       { Name: "CSS", Icon: "css" },
@@ -185,10 +214,13 @@ export const Projects: (Web | Mobile)[] = [
     Team: false,
   },
   {
-    Name: "SN Hack Hub",
+    Name: {
+      Tittle: "SN Hack Hub",
+      SubTittle: "Uma comunidade para compartilhar hacks de Super Nintendo.",
+    },
     Describe: {
-      Smart: "Plataforma de compartilhamento de hack ROMs.",
-      Full: "Plataforma desenvolvida para a comunidade de Super Nintendo, inspirada no SMW Central, que permite compartilhar, publicar e baixar hack ROMs de diferentes jogos. Os usuários podem criar contas, personalizar seus perfis e explorar conteúdos por meio de um sistema de busca. O projeto conta com validação de arquivos enviados e operações de gerenciamento de conteúdo. Desenvolvido com React no front-end e Express.js no back-end, também passou por uma migração de MySQL para PostgreSQL durante sua evolução.",
+      Smart: "Flagsaforma de compartilhamento de hack ROMs.",
+      Full: "Flagsaforma desenvolvida para a comunidade de Super Nintendo, inspirada no SMW Central, que permite compartilhar, publicar e baixar hack ROMs de diferentes jogos. Os usuários podem criar contas, personalizar seus perfis e explorar conteúdos por meio de um sistema de busca. O projeto conta com validação de arquivos enviados e operações de gerenciamento de conteúdo. Desenvolvido com React no front-end e Express.js no back-end, também passou por uma migração de MySQL para PostgreSQL durante sua evolução.",
     },
     Cover: "HackROM.png",
     Features: [
@@ -199,10 +231,13 @@ export const Projects: (Web | Mobile)[] = [
       "Interface responsiva",
       "Validação de tipos de arquivos enviados",
     ],
-    Plat: ["Site", "API"],
+    Flags: [
+      { Name: "Site", Icon: CiGlobe },
+      { Name: "API", Icon: IoCodeSlash },
+      { Name: "2024", Icon: MdOutlineCalendarMonth },
+    ],
     Photo: "HackRoms.jpeg",
     Repository: "https://github.com/ALAN-MS-SU/hack-roms",
-    Year: "2024",
     Technology: [
       { Name: "HTML", Icon: "html" },
       { Name: "CSS", Icon: "css" },
@@ -217,10 +252,13 @@ export const Projects: (Web | Mobile)[] = [
     URL: undefined,
   },
   {
-    Name: "ToDo List",
+    Name: {
+      Tittle: "ToDo List",
+      SubTittle: "Suas tarefas organizadas em qualquer lugar.",
+    },
     Describe: {
       Smart: "Aplicativo mobile de gerenciamento de tarefas.",
-      Full: "Aplicativo mobile para organização de tarefas, desenvolvido com React Native e Expo. Permite adicionar e remover atividades por meio de uma interface simples e intuitiva, mantendo os dados salvos localmente no dispositivo. Um projeto que explora o desenvolvimento multiplataforma e a criação de experiências mobile com armazenamento local.",
+      Full: "Aplicativo mobile para organização de tarefas, desenvolvido com React Native e Expo. Permite adicionar e remover atividades por meio de uma interface simples e intuitiva, mantendo os dados salvos localmente no dispositivo. Um projeto que explora o desenvolvimento multiFlagsaforma e a criação de experiências mobile com armazenamento local.",
     },
     Cover: "ToDoList.png",
     Features: [
@@ -228,11 +266,10 @@ export const Projects: (Web | Mobile)[] = [
       "Remoção de tarefas",
       "Interface simples e intuitiva",
       "Armazenamento local de dados",
-      "Desenvolvimento multiplataforma com React Native",
+      "Desenvolvimento multiFlagsaforma com React Native",
     ],
     Photo: "ToDoList.jpg",
     Repository: "https://github.com/ALAN-MS-SU/ToDoList",
-    Year: "2025",
     Technology: [
       { Name: "CSS", Icon: "css" },
       { Name: "JavaScript", Icon: "js" },
@@ -242,17 +279,22 @@ export const Projects: (Web | Mobile)[] = [
       { Name: "Tailwind CSS", Icon: "tailwindcss" },
       { Name: "Git", Icon: "git" },
       { Name: "Expo", Icon: "expo" },
-      { Name: "Android", Icon: "android" },
       { Name: "Apple", Icon: "apple" },
     ],
-    Plat: ["App"],
+    Flags: [
+      { Name: "App", Icon: MdOutlineSmartphone },
+      { Name: "2025", Icon: MdOutlineCalendarMonth },
+    ],
     Team: false,
     Download:
       "https://github.com/ALAN-MS-SU/ToDoList/releases/download/Apk/application-6590ae34-278d-463c-af30-68af453b4679.apk",
     URL: undefined,
   },
   {
-    Name: "SU-API",
+    Name: {
+      Tittle: "SU-API",
+      SubTittle: "Explore o universo de Steven Universe por uma API REST.",
+    },
     Describe: {
       Smart: "API REST pública sobre Steven Universe.",
       Full: "API pública e open source que disponibiliza dados sobre o universo de Steven Universe, incluindo personagens, Gems, fusões, armas e outros elementos da série do Cartoon Network. A aplicação organiza as informações em endpoints REST, permitindo consultas por categoria e buscas por nome. Desenvolvida com NestJS, utiliza Prisma como ORM e PostgreSQL para estruturar e consultar os dados, além de contar com migrações para manter a evolução do banco de dados organizada.",
@@ -266,10 +308,12 @@ export const Projects: (Web | Mobile)[] = [
       "Migrações e gerenciamento do banco de dados",
       "Projeto open source",
     ],
-    Plat: ["API"],
+    Flags: [
+      { Name: "API", Icon: IoCodeSlash },
+      { Name: "2025", Icon: MdOutlineCalendarMonth },
+    ],
     Photo: "SU-API.png",
     Repository: "https://github.com/ALAN-MS-SU/su-api",
-    Year: "2025",
     Technology: [
       { Name: "JavaScript", Icon: "js" },
       { Name: "TypeScript", Icon: "ts" },

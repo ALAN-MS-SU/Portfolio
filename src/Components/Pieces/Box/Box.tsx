@@ -26,7 +26,7 @@ export function Box({ Project, ID }: { Project: Project; ID: number }) {
         <div className="absolute bottom-0 h-60 bg-primary flex justify-center items-center w-full rounded-b-3xl">
           <div className=" relative w-full transition-all ease-in h-full z-0 px-6 flex flex-col justify-around items-center">
             <h1 className="flex justify-center items-center font-semibold text-text-secondary lg:text-lg text-sm z-10">
-              {Project.Name}
+              {Project.Name.Tittle}
             </h1>
             <p className="flex justify-center items-center font-light text-text-secondary text-[100%] z-10">
               {Project.Describe.Smart}

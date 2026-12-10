@@ -7,7 +7,7 @@ export async function UserSection() {
       id="Initiation"
       className="flex flex-col justify-center items-center gap-y-15 xl:gap-x-[300px] lg:gap-x-[200px] md:gap-x-[100px] gap-x-[50px] mt-[30px] min-h-screen relative w-full"
     >
-      <div className="bg-bg-yes rounded-full p-2 pr-4 pl-8 animate-user [animation-delay:800ms] opacity-0 border-2 border-border-yes">
+      <div className="bg-bg-yes rounded-full p-2 pr-4 pl-8 relative animate-user [animation-delay:800ms] opacity-0 border-2 border-border-yes">
         <div className="bg-yes h-[10px] w-[10px] rounded-full absolute top-[calc(50%-5px)] left-3.5"></div>
         <p className="text-text-primary text-sm">{Available}</p>
       </div>

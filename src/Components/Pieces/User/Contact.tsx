@@ -43,7 +43,7 @@ export function Contact() {
           <p className="text-xl text-justify text-text-primary-light pl-5 w-9/10">
             {Phase.Text}
           </p>
-          <div className="bg-bg-yes rounded-full p-2 pr-4 pl-8 animate-user [animation-delay:800ms] opacity-0 border-2 border-border-yes">
+          <div className="bg-bg-yes rounded-full p-2 pr-4 pl-8 relative border-2 border-border-yes">
             <div className="bg-yes h-[10px] w-[10px] rounded-full absolute top-[calc(50%-5px)] left-3.5"></div>
             <p className="text-text-primary text-lg">{Status}</p>
           </div>
@@ -51,11 +51,8 @@ export function Contact() {
         <div className="w-3/5 flex flex-col justify-center items-center gap-y-10">
           {Contacts.map(({ Name, Link: { Label, Href }, Icon }, index) => {
             return (
-              <Link href={Href} target="_blank">
-                <div
-                  className="w-150 bg-bg-light border-2 border-border-light flex flex-row py-4 px-5 rounded-3xl justify-start items-center gap-x-10 relative cursor-pointer hover:scale-110 transition-all ease-in"
-                  key={index}
-                >
+              <Link href={Href} target="_blank" key={index}>
+                <div className="w-150 bg-bg-light border-2 border-border-light flex flex-row py-4 px-5 rounded-3xl justify-start items-center gap-x-10 relative cursor-pointer hover:scale-110 transition-all ease-in">
                   <div className=" bg-primary rounded-full p-3">
                     <Icon className="w-8 h-8 text-text-secondary " />
                   </div>
