@@ -53,7 +53,7 @@ export function Reveal({
   }, [pathname]);
 
   return (
-    <div ref={ElementRef} className={`reveal ${className}`}>
+    <div ref={ElementRef} className={`reveal ${className?className:""}`}>
       {children}
     </div>
   );

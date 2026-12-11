@@ -20,6 +20,7 @@ export type User = {
 export type About = {
   Tittle: string;
   HeadLine: string;
+  ButtonEmphasis: string;
   About: string[];
   Emphasis: {
     Tittle: string;
