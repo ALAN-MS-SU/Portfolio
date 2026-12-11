@@ -14,9 +14,9 @@ export function Stack() {
       "bg-clip-text text-transparent bg-gradient-to-br from-third to-secondary",
   });
   return (
-    <section id="Stack" className={"min-h-screen px-20"}>
+    <section id="Stack" className={"min-h-screen lg:px-20 md:px-10 sm:px-5 px-3"}>
       <div className="flex flex-col w-full">
-        <div className="w-200">
+        <div className="md:w-200 w-full">
           <Reveal>
             <div className="flex flex-row justify-start items-center gap-x-5 mb-5">
               <h1 className="text-lg font-bold text-primary ">{Tittle}</h1>
@@ -37,23 +37,29 @@ export function Stack() {
         </div>
 
         <Reveal>
-          <div className="grid grid-cols-2 mt-5 gap-5 w-full">
+          <div className="grid 2xl:grid-cols-2 grid-cols-1 mt-5 gap-5 w-full">
             {Boxes.map(({ Name, Describe, Stack, Icon, Color }, index) => {
               return (
                 <div
                   key={index}
-                  className={`flex flex-row border-2 ${BorderColors[Color]} p-5 rounded-4xl justify-start h-50 w-full`}
+                  className={`flex flex-row border-2 ${BorderColors[Color]} p-5 rounded-4xl justify-start h-55 w-full`}
                 >
-                  <Icon className={`${Colors[Color]} w-25 h-25`} />
-                  <div className={`h-20 w-0.5 ${BgColors[Color]} mx-8`} />
+                  <Icon
+                    className={`${Colors[Color]} w-25 h-25 sm:block hidden`}
+                  />
+                  <div
+                    className={`h-20 w-0.5 ${BgColors[Color]} mx-8 sm:block hidden`}
+                  />
                   <div className="flex flex-col justify-between w-full">
-                    <h3 className={`${Colors[Color]} font-bold text-3xl`}>
+                    <h3
+                      className={`${Colors[Color]} font-bold sm:text-3xl text-2xl`}
+                    >
                       {Name}
                     </h3>
-                    <p className="text-xl text-text-primary-light">
+                    <p className="sm:text-xl text-lg text-text-primary-light">
                       {Describe}
                     </p>
-                    <div className="flex flex-row justify-around w-8/10">
+                    <div className="flex flex-row justify-around 2xl:w-8/10 lg:w-1/2 md:w-2/3 sm:w-3/4 w-full">
                       {Stack.map(({ Name, Icon }, index) => {
                         return (
                           <div
@@ -79,14 +85,18 @@ export function Stack() {
           </div>
         </Reveal>
         <Reveal>
-          <div className="bg-bg-emphasis border-2 border-primary w-full h-30 rounded-4xl flex flex-row justify-start items-center pl-10 mt-15 relative">
-            <Emphasis.Icon.First className="w-15 h-15 text-primary" />
-            <div className={`h-20 w-0.5 bg-primary mx-8`} />
+          <div className="bg-bg-emphasis border-2 border-primary w-full h-30 rounded-4xl flex flex-row justify-start items-center md:pl-10 pl-5 mt-15 relative">
+            <Emphasis.Icon.First className="w-15 h-15 text-primary sm:block hidden" />
+            <div
+              className={`h-20 w-0.5 bg-primary md:mx-8 mx-4 sm:block hidden`}
+            />
             <div>
-              <h3 className="font-bold text-2xl">{Emphasis.Tittle}</h3>
-              <p className="text-lg">{Emphasis.Describe}</p>
+              <h3 className="font-bold sm:text-2xl text-xl">{Emphasis.Tittle}</h3>
+              <p className="md:text-lg text-sm 2xl:w-19/20 sm:w-9/10 w-full">
+                {Emphasis.Describe}
+              </p>
             </div>
-            <Emphasis.Icon.Last className="w-15 h-15 text-primary absolute right-5 top-[cacl(50%-30px)]" />
+            <Emphasis.Icon.Last className="md:w-15 md:h-15 w-12 h-12 text-primary absolute right-5 md:top-[calc(50%-1.875rem)] top-[calc(50%-1.5rem)] sm:block hidden" />
           </div>
         </Reveal>
       </div>

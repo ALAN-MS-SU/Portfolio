@@ -19,9 +19,9 @@ export function About() {
     <>
       <section
         id="About"
-        className="flex xl:flex-row flex-col justify-between items-center gap-x-0 w-full min-h-screen md:px-20 sm:px-10 px-4 h-full pb-20"
+        className="flex xl:flex-row flex-col justify-between items-center gap-x-0 w-full min-h-screen md:px-20 sm:px-10 px-5 h-full pb-20"
       >
-        <div className="xl:w-11/20 w-full h-full flex flex-col justify-center sm:px-0 px-1 ">
+        <div className="xl:w-11/20 w-full h-full flex flex-col justify-center ">
           <Reveal>
             <div className="flex flex-row justify-start items-center gap-x-5 mb-5">
               <h1 className="text-lg font-bold text-primary ">{Tittle}</h1>
@@ -63,24 +63,22 @@ export function About() {
           </Reveal>
         </div>
 
-        <div className="xl:w-9/20 w-full 2xl:h-screen h-200 flex flex-col items-center">
+        <div className="xl:w-9/20 sm:w-8/10 w-full 2xl:h-screen xl:h-200 h-full flex flex-col items-center">
           <div className="relative 2xl:top-30 xl:top-35 top-0 xl:mt-0 mt-5 xl:left-15">
             <Reveal>
               <div className="flex justify-center items-center">
-                <div className="flex flex-wrap md:w-175 w-full justify-center items-center md:gap-5 gap-3 ">
+                <div className="flex flex-wrap md:w-175 sm:w-180 w-full justify-center items-center gap-5">
                   {Cards.map(({ Name, Statistic, Icon, Color }, index) => {
                     return (
                       <div
                         key={index}
-                        className="border-border-light border-2 2xl:w-80 2xl:h-60 xl:h-50 xl:w-70 md:w-80 md:h-60 sm:w-70 sm:h-50 w-65 h-45 rounded-4xl px-8 flex flex-col justify-center hover:border-primary transition-all ease-in"
+                        className="border-border-light border-2 2xl:w-80 2xl:h-60 xl:h-50 xl:w-70 sm:w-80 h-60 w-full  rounded-4xl px-8 flex flex-col justify-center hover:border-primary transition-all ease-in"
                       >
-                        <Icon
-                          className={`md:text-7xl text-6xl ${Colors[Color]}`}
-                        />
-                        <h3 className="font-bold 2xl:text-3xl xl:text-2xl md:text-3xl text-2xl w-full">
+                        <Icon className={`text-7xl ${Colors[Color]}`} />
+                        <h3 className="font-bold 2xl:text-3xl xl:text-2xl text-3xl w-full">
                           {Name}
                         </h3>
-                        <p className="w-full 2xl:text-lg xl:text-sm md:text-lg text-[100%] text-text-primary-light">
+                        <p className="w-full 2xl:text-lg xl:text-sm text-xl text-text-primary-light">
                           {Statistic}
                         </p>
                       </div>
