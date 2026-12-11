@@ -23,7 +23,7 @@ export function Stack() {
               <div className="bg-primary h-[2px] w-50" />
             </div>
 
-            <h2 className="text-[300%] font-bold w-full leading-none mb-5">
+            <h2 className="sm:text-[300%] text-4xl font-bold w-full leading-none mb-5">
               {Head.map(({ Item }) => {
                 return Item;
               })}

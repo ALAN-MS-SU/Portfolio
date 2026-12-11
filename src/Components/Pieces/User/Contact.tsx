@@ -16,7 +16,10 @@ export function Contact() {
       "text-transparent bg-clip-text bg-gradient-to-br from-third to-secondary",
   });
   return (
-    <section id="Contact" className="flex flex-col min-h-screen px-20">
+    <section
+      id="Contact"
+      className="flex flex-col min-h-screen md:px-20 sm:px-10 px-5"
+    >
       <Reveal>
         <div className="flex flex-row justify-center items-center gap-x-5 mb-5">
           <div className="bg-primary h-[2px] w-50" />
@@ -27,7 +30,7 @@ export function Contact() {
         </div>
       </Reveal>
       <Reveal>
-        <h2 className="text-6xl text-center mb-5 font-bold">
+        <h2 className="sm:text-6xl text-5xl text-center mb-5 font-bold">
           {HeadTittle.map(({ Item }) => {
             return Item;
           })}
@@ -39,26 +42,31 @@ export function Contact() {
         </p>
       </div>
       <Reveal>
-        <div className="w-full  flex flex-row mt-15">
-          <div className="w-2/5 flex flex-col gap-y-10 items-center">
-            <h3 className="text-7xl font-bold ">
+        <div className="w-full flex 2xl:flex-row flex-col mt-15">
+          <div className="2xl:w-2/5 w-full flex flex-col gap-y-10 items-center">
+            <h3 className="lg:text-6xl md:text-5xl sm:text-4xl text-3xl font-bold ">
               {PhaseTittle.map(({ Item }) => {
                 return Item;
               })}
             </h3>
-            <p className="text-xl text-justify text-text-primary-light pl-5 w-9/10">
+            <p className="lg:text-xl text-lg text-justify text-text-primary-light 2xl:pl-5 pl-0 2xl:w-9/10 w-full">
               {Phase.Text}
             </p>
             <div className="bg-bg-yes rounded-full p-2 pr-4 pl-8 relative border-2 border-border-yes">
-              <div className="bg-yes h-[10px] w-[10px] rounded-full absolute top-[calc(50%-5px)] left-3.5"></div>
+              <div className="bg-yes lg:h-2.5 lg:w-2.5 w-3 h-3 rounded-full absolute lg:top-[calc(50%-5px)] top-[calc(50%-.375rem)] left-3.5" />
               <p className="text-text-primary text-lg">{Status}</p>
             </div>
           </div>
-          <div className="w-3/5 flex flex-col justify-center items-center gap-y-10">
+          <div className="2xl:w-3/5 w-full mt-10 flex 2xl:flex-col sm:flex-wrap flex-col justify-center items-center gap-10">
             {Contacts.map(({ Name, Link: { Label, Href }, Icon }, index) => {
               return (
-                <Link href={Href} target="_blank" key={index}>
-                  <div className="w-150 bg-bg-light border-2 border-border-light flex flex-row py-4 px-5 rounded-3xl justify-start items-center gap-x-10 relative cursor-pointer hover:scale-110 transition-all ease-in">
+                <Link
+                  href={Href}
+                  className="sm:w-150 w-full"
+                  target="_blank"
+                  key={index}
+                >
+                  <div className=" w-full bg-bg-light border-2 border-border-light flex flex-row py-4 px-5 rounded-3xl justify-start items-center gap-x-10 relative cursor-pointer hover:scale-110 transition-all ease-in">
                     <div className=" bg-primary rounded-full p-3">
                       <Icon className="w-8 h-8 text-text-secondary " />
                     </div>
