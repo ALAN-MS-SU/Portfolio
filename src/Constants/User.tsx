@@ -1,11 +1,7 @@
-import { About, User } from "../Model/@Types";
-import { FaLinkedin, FaGithubSquare } from "react-icons/fa";
+import { User } from "../Model/@Types";
 import { VscDeveloperTools } from "react-icons/vsc";
 import { HiOutlineRocketLaunch } from "react-icons/hi2";
 import { FaPeopleGroup } from "react-icons/fa6";
-import { LiaLaptopCodeSolid } from "react-icons/lia";
-import { LuBlocks } from "react-icons/lu";
-import { GoGear } from "react-icons/go";
 import { Projects } from "./Projects";
 export const GitUser: User = {
   Name: "Alan Martins",
@@ -37,5 +33,3 @@ export const GitUser: User = {
     },
   ],
 };
-
-

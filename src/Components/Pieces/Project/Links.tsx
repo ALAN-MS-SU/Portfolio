@@ -1,5 +1,4 @@
 import { Mobile, Project, Web } from "@/Model/@Types";
-import { LinkStyle } from "../Shared/Link";
 import Link from "next/link";
 import { ProjectPage } from "@/Constants/ProjectPage";
 
