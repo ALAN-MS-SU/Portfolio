@@ -21,14 +21,7 @@ export function ProjectView({ ID }: { ID: number }) {
   return (
     <>
       <Header Animate={false} />
-      <div className="relative flex flex-row w-full h-full px-10 pt-20 gap-x-15">
-        {/* <Button
-        onClick={Router.back}
-        className="absolute md:w-auto w-full flex flex-row justify-center gap-x-3 outline-none items-center transition-colors ease-in border-2 cursor-pointer lg:p-3 p-2 md:rounded-xl md:border-x-2 border-x-0 md:border-t-2 border-t-0 lg:text-xl text-md font-bold text-nowrap ButtonOff left-15 top-5"
-      >
-        <FaArrowLeftLong className="w-full" />
-        <p className=" text-lg font-semibold">{Exit}</p>
-      </Button> */}
+      <div className="relative flex xl:flex-row flex-col w-full h-full md:px-20 sm:px-10 px-2 md:pt-20 pt-25 gap-x-15">
         <Main
           Photo={Photo}
           Mob={Flags.some((plat) => plat.Name == "App") ? true : false}
@@ -37,6 +30,7 @@ export function ProjectView({ ID }: { ID: number }) {
         <Infs
           Repository={Repository}
           URL={URL}
+          Technology={Technology}
           Features={Features}
           Download={Download}
           Describe={Describe}

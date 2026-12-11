@@ -4,7 +4,7 @@ import { Stack } from "@/Model/@Types";
 import Image from "next/image";
 export function StackDiv({ Technologies }: { Technologies: Stack[] }) {
   return (
-    <div className="flex flex-wrap justify-center items-center w-full h-full gap-x-5 gap-y-0">
+    <div className="flex flex-wrap justify-center items-center w-full h-full gap-x-5 xl:gap-y-0 gap-y-5">
       {Technologies.map((Item, index) => {
         return (
           <div

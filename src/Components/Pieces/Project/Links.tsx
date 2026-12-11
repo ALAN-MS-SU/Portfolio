@@ -20,7 +20,7 @@ export function Links({
   } = ProjectPage;
   return (
     <div className="flex flex-col justify-center items-center w-full gap-y-2">
-      {!Repository && !URL && !Download && <p className="w-full h-full font-bold flex justify-center items-center text-xl">{NoLinks}</p>}
+      {!Repository && !URL && !Download && <p className="w-full h-full font-bold flex justify-center items-center sm:text-xl text-lg">{NoLinks}</p>}
       {Repository && (
         <Link
           className="flex w-60 flex-row bg-primary font-bold text-[100%] text-text-secondary py-2 rounded-full justify-center items-center gap-x-2 shadow-2xl  transition-all ease-in hover:bg-secondary"

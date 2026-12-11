@@ -2,7 +2,7 @@ import { Project } from "../../../Model/@Types";
 export function Tittle({ Name: { Tittle, SubTittle } }: Pick<Project, "Name">) {
   return (
     <div className="flex flex-col justify-start items-start mt-5">
-      <h1 className="text-5xl text-text-primary text-start font-bold">
+      <h1 className="md:text-5xl sm:text-4xl text-3xl  text-text-primary text-start font-bold">
         {Tittle}
       </h1>
       <h2 className="text-lg text-text-primary-light font-semibold mt-3">

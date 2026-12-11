@@ -4,6 +4,7 @@ import { Button } from "../Shared/Button";
 import { useRouter } from "next/navigation";
 import { Dispatch, RefObject, SetStateAction } from "react";
 import { Items } from "@/Model/@Types";
+import { FilterPop } from "@/Constants/Filter";
 
 export function PoPapFilter({
   Bg,
@@ -22,18 +23,19 @@ export function PoPapFilter({
   SetPagination: Dispatch<SetStateAction<number>>;
   FilterOptions: RefObject<HTMLDivElement | null>;
 }) {
+  const { Buttons } = FilterPop;
   const Router = useRouter();
   return (
     <>
       <div
         ref={Bg}
-        className="hidden fixed z-30 w-screen h-screen bg-gray-500 top-0 opacity-30"
+        className="block fixed z-30 w-full h-screen bg-gray-500 top-0 opacity-30"
       ></div>
 
       <div
         ref={FilterOptions}
         className={
-          "fixed hidden flex-col justify-start bg-bg-light sm:right-[calc(50%-420px)] right-[calc(50%-150px)] top-[calc(50%-300px)] px-4 pb-4 rounded-2xl @container w-210 h-150 overflow-y-scroll z-40 shadow-2xl shadow-primary"
+          "fixed block flex-col justify-start bg-bg-light md:right-[calc(50%-26.25rem)] top-[calc(50%-18.75rem)] md:px-4 px-2 pb-4 rounded-2xl @container md:w-210 w-29/30 h-150 overflow-y-scroll z-40 shadow-2xl shadow-primary"
         }
       >
         <IoCloseOutline
@@ -49,7 +51,7 @@ export function PoPapFilter({
               <div
                 className={`flex flex-row justify-center items-center h-12 gap-x-5 ${index !== 0 ? "mt-5" : ""}`}
               >
-                <Icon className="text-primary h-full w-12" />
+                <Icon className="text-primary h-12 w-12" />
                 <span className="text-start font-bold w-full h-full flex items-center text-xl">
                   {Name}
                 </span>
@@ -60,7 +62,7 @@ export function PoPapFilter({
         })}
         <div className="flex flex-row justify-around">
           <Button
-            Text="Limpar"
+            Text={Buttons.Clear}
             className="mt-5"
             onClick={() => {
               const boxes = Array.from(document.querySelectorAll(".box"));
@@ -82,7 +84,7 @@ export function PoPapFilter({
             }}
           />
           <Button
-            Text="Filtrar"
+            Text={Buttons.Submit}
             className="mt-5"
             onClick={() => {
               const boxes = Array.from(document.querySelectorAll(".box"));
