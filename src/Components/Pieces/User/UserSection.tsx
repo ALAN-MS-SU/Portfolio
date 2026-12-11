@@ -6,7 +6,7 @@ export function UserSection() {
   return (
     <section
       id="Initiation"
-      className="flex flex-col justify-center items-center 2xl:gap-y-10 md:gap-y-15 gap-y-10 sm:gap-y-5 mt-[30px] min-h-screen relative w-full px-2"
+      className="flex flex-col justify-center items-center 2xl:gap-y-10 sm:gap-y-15 gap-y-10 mt-[30px] min-h-screen relative w-full px-2"
     >
       <div className="bg-bg-yes rounded-full p-2 pr-4 pl-8 relative animate-user [animation-delay:800ms] opacity-0 border-2 border-border-yes">
         <div className="bg-yes lg:h-2.5 lg:w-2.5 w-3 h-3 rounded-full absolute lg:top-[calc(50%-5px)] top-[calc(50%-.375rem)] left-3.5"></div>

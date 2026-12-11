@@ -1,4 +1,4 @@
-export * from "./Header";
+export * from "./Shared/Header";
 export * from "./Box/Box";
 export * from "./User/ProjectSection";
 export * from "./Project/Tittle";
